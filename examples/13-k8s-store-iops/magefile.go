@@ -14,8 +14,8 @@ import (
 	"os/exec"
 	"strings"
 
+	"git.buetow.org/ebpf-for-sres/examples/internal/magebpf"
 	"github.com/magefile/mage/sh"
-	"github.com/snonux/ebpf-for-sres/examples/internal/magebpf"
 )
 
 const bin = "storeiops"

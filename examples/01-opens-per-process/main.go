@@ -12,7 +12,7 @@ import (
 	"sort"
 	"unsafe"
 
-	"github.com/snonux/ebpf-for-sres/examples/internal/bpfrun"
+	"git.buetow.org/ebpf-for-sres/examples/internal/bpfrun"
 )
 
 // The compiled BPF object is embedded into this binary when it is built. The

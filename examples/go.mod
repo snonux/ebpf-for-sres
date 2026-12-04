@@ -1,4 +1,4 @@
-module github.com/snonux/ebpf-for-sres/examples
+module git.buetow.org/ebpf-for-sres/examples
 
 go 1.22
 

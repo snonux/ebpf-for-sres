@@ -7,7 +7,7 @@
 //	sudo -E mage test   builds, runs it for 4s under load, checks the output
 package main
 
-import "github.com/snonux/ebpf-for-sres/examples/internal/magebpf"
+import "git.buetow.org/ebpf-for-sres/examples/internal/magebpf"
 
 const bin = "opensnoop"
 

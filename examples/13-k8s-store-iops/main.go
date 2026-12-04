@@ -21,8 +21,8 @@ import (
 	"time"
 	"unsafe"
 
+	"git.buetow.org/ebpf-for-sres/examples/internal/bpfrun"
 	bpf "github.com/aquasecurity/libbpfgo"
-	"github.com/snonux/ebpf-for-sres/examples/internal/bpfrun"
 )
 
 // The compiled BPF program, embedded at build time.

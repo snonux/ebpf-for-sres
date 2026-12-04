@@ -2,7 +2,7 @@
 // fetch and build libbpf (through libbpfgo), dump vmlinux.h, compile the BPF C
 // file with clang, then build the Go loader with the BPF object embedded.
 //
-// It mirrors what github.com/snonux/ior does, minus everything ior needs only
+// It mirrors what git.buetow.org/ior does, minus everything ior needs only
 // because it is a big tool (probe generation, test gates, packaging).
 package magebpf
 

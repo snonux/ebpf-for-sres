@@ -1,5 +1,5 @@
 # Build environment for fully static example binaries (mage static), based on
-# Rocky Linux 9. Adapted from ior's Dockerfile (github.com/snonux/ior), which
+# Rocky Linux 9. Adapted from ior's Dockerfile (git.buetow.org/ior), which
 # has done this on Rocky 9 for a while: Rocky 9 ships no libelf.a and no
 # libzstd.a, so both are built from source; glibc-static and zlib-static come
 # from CRB; the elfutils source RPM comes from the baseos-source repo.
