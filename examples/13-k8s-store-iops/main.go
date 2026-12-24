@@ -50,6 +50,15 @@ type stats struct {
 
 func main() {
 	flag.Parse()
+	// The flag package accepts any duration, but time.NewTicker panics on zero
+	// or less, and only after the BPF programs are attached. Refuse such an
+	// interval before setting anything up, the way flag.Parse refuses a bad
+	// value: message, usage, exit status 2.
+	if *interval <= 0 {
+		fmt.Fprintf(flag.CommandLine.Output(), "invalid value %q for flag -interval: must be positive\n", *interval)
+		flag.Usage()
+		os.Exit(2)
+	}
 	// Work out WHAT to trace before loading anything: the container's mount
 	// namespace and the device number of the filesystem at -path.
 	mntns, dev := target()
